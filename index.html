@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <link href="[https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap)" rel="stylesheet">
+    <title>myApp</title>
+</head>
+<body>
+   <header>
+    <h1>Fitnes Progress Tracker</h1>
+   </header> 
+   <p id="date">Current Date: </p>
+   <p>Welcome to the Fitness Progerss Trecker! This app helps you track your fitness journey and stay motivated.</p>
+   <p>To get started, simply log your workouts and monitor your progress over time.</p>
+   <form id="add-form">
+    <input type="text" id="exercise-name" placeholder="Exercise name e.g., runnig" required>
+    <input type="number" id="exercise-goal" placeholder="Daily goal (e.g., 30 reps)" required>
+    <input type="number" id="exercise-progression" placeholder="Прогрессия (+2 в день)" required>
+    <button type="submit">Add Exercise</button>
+   </form>
+   <section id="exercise-list"></section>
+   
+   <script src="app.js"></script>
+</body>
+</html>

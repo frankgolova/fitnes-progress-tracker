@@ -1,0 +1,207 @@
+/* Базовые настройки и шрифты */
+:root {
+    --primary-color: #DF5830; 
+    --surface-color: #FFFFFF;
+    --bg-color: #F8F9FA;
+    --border-color: #DFE2E4;
+    --text-main: #1A1A1B;
+    --text-secondary: #6B6B6B;
+    --radius: 20px; 
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.05), 0 4px 8px rgba(0, 0, 0, 0.02);
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+#date {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+/* Форма добавления упражнения */
+#add-form {
+    background: var(--surface-color);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+input {
+    background-color: #F1F3F4;
+    border: 1px solid var(--border-color);
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s;
+    flex: 1;
+}
+
+input:focus {
+    border-color: var(--primary-color);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+button[type="submit"] {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+}
+
+button[type="submit"]:hover {
+    background-color: #c44a28;
+    box-shadow: 0 4px 12px rgba(223, 88, 48, 0.3);
+}
+
+/* Список упражнений */
+#exercise-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Карточка упражнения */
+.exercise-card {
+    background: var(--surface-color);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.exercise-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+}
+
+.exercise-card p {
+    margin: 4px 0;
+    color: var(--text-secondary);
+}
+
+.set-history {
+    background: #F9FAFB;
+    padding: 16px;
+    border-radius: 16px;
+    margin: 16px 0;
+}
+
+.set-history ul {
+    margin: 8px 0 0 0;
+    padding-left: 20px;
+    font-size: 14px;
+}
+
+/* Контролы внутри карточки */
+.card-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.reps-input {
+    grid-column: span 2;
+    margin-bottom: 8px;
+}
+
+.add-log-btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    grid-column: span 2;
+}
+
+.undo-btn {
+    background-color: #E8EAED;
+    color: var(--text-main);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.delete-exercise-btn {
+    background-color: #FEEBEB;
+    color: #D93025;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.undo-btn:hover, .delete-exercise-btn:hover {
+    opacity: 0.8;
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    #add-form {
+        flex-direction: column;
+    }
+}
+
+
+.full-width {
+    grid-column: 1 / -1; /* Растянуться от первой до последней линии */
+    text-align: center;   /* Текст внутри тоже по центру */
+}
+
+.container-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.change-goal {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    grid-column: span 2;
+}
+
+.save-goal {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    grid-column: span 2;
+}
+
+.success-msg {
+    color:rgb(48, 226, 51) !important ;
+    font-weight: 700;
+}
